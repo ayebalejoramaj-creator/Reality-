@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#eaf1ff">
+<title>Reality — Life Simulator</title>
+<link rel="stylesheet" href="assets/reality.css">
+</head>
+<body>
+<div id="orientationNotice">Please rotate your device to landscape to play Reality.</div>
+<main id="game">
+  <section id="homeScreen" class="screen active" aria-label="Reality home">
+    <img class="home-art" src="assets/reality-home-reference.png" alt="Reality adult home pilot visual">
+    <div class="hotspots">
+      <button class="hotspot nav-home" data-page="home" aria-label="Home"></button>
+      <button class="hotspot nav-life" data-page="life" aria-label="Life"></button>
+      <button class="hotspot nav-work" data-page="work" aria-label="Work"></button>
+      <button class="hotspot nav-study" data-page="study" aria-label="Study"></button>
+      <button class="hotspot nav-social" data-page="people" aria-label="Social"></button>
+      <button class="hotspot nav-finance" data-page="finance" aria-label="Finance"></button>
+      <button class="hotspot nav-travel" data-page="world" aria-label="Travel"></button>
+      <button class="hotspot nav-more" data-page="more" aria-label="More"></button>
+      <button class="hotspot schedule-hotspot" data-page="life" aria-label="Today's schedule"></button>
+      <button class="hotspot wellbeing-hotspot" data-page="life" aria-label="Wellbeing"></button>
+      <button class="hotspot news-hotspot" data-page="world" aria-label="World news"></button>
+      <button class="hotspot profile-hotspot" data-action="profile" aria-label="Player profile"></button>
+      <button class="hotspot welcome-hotspot" data-page="life" aria-label="Begin your day"></button>
+    </div>
+    <div class="home-actions">
+      <button class="glass-pill" data-page="life">Start your day <span>→</span></button>
+      <button class="glass-pill" data-action="reset">Reset pilot</button>
+    </div>
+  </section>
+
+  <section id="appScreen" class="screen">
+    <header class="topbar">
+      <button class="brand" data-page="home"><span class="crown">♛</span><span><b>REALITY</b><small>Live · Learn · Thrive</small></span></button>
+      <div class="top-meta"><span id="dateLabel">Day 1</span><b id="timeLabel">08:15 AM</b></div>
+      <div class="top-meta location"><span>⌖</span><span id="locationLabel">Kampala, Uganda</span><small id="weatherLabel">Mostly sunny · 24°C</small></div>
+      <div class="money" id="moneyLabel">UGX 500,000</div>
+      <button class="avatar" data-action="profile" aria-label="Profile">J</button>
+      <button class="icon-button" data-page="more" aria-label="Settings">⚙</button>
+    </header>
+    <nav class="rail" aria-label="Main navigation">
+      <button data-page="home">⌂<small>Home</small></button>
+      <button data-page="life">♡<small>Life</small></button>
+      <button data-page="work">▣<small>Work</small></button>
+      <button data-page="study">◇<small>Study</small></button>
+      <button data-page="people">♧<small>Social</small></button>
+      <button data-page="finance">▥<small>Finance</small></button>
+      <button data-page="world">✈<small>Travel</small></button>
+      <button data-page="more">•••<small>More</small></button>
+    </nav>
+    <div class="page-wrap">
+      <div class="page-heading"><div><span class="eyebrow">YOUR LIFE, YOUR STORY</span><h1 id="pageTitle">Life</h1><p id="pageSubtitle">Shape your day, one decision at a time.</p></div><button class="primary" id="advanceDay">Advance time +1 hour</button></div>
+      <div id="pageContent" class="content-grid"></div>
+    </div>
+    <div id="toast" role="status" aria-live="polite"></div>
+  </section>
+</main>
+<script src="assets/reality.js"></script>
+</body>
+</html>
