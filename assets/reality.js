@@ -1,7 +1,7 @@
 (() => {
   const STORAGE_KEY = 'realityPilotState_v2';
   const defaults = {
-    name: 'Joram', age: 18, location: 'Kampala, Uganda', currency: 'UGX', cash: 500000,
+    name: 'Player', age: 18, location: 'Choose your location', currency: 'UGX', cash: 500000,
     day: 1, minutes: 495, health: 92, happiness: 88, energy: 90, hunger: 25,
     fitness: 55, hygiene: 90,
     relationships: { Amara: 62, Daniel: 48, Joan: 70 }, posts: []
@@ -9,6 +9,8 @@
   let state;
   try { state = { ...defaults, ...JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}') }; }
   catch { state = { ...defaults }; }
+  if (state.name === 'Joram') state.name = 'Player';
+  if (state.location === 'Kampala, Uganda') state.location = 'Choose your location';
   let activePage = 'home';
   const $ = selector => document.querySelector(selector);
   const pageInfo = {
