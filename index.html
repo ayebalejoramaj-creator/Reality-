@@ -1,4 +1,53 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#eaf1ff"><title>Reality — Your Life, Your Story</title><link rel="preconnect" href="https://images.unsplash.com"><link rel="stylesheet" href="assets/reality.css"></head><body><div id="rotateNotice">Reality is designed for landscape. Please rotate your device.</div><main id="realityApp"><div class="scene" id="scene"><div class="scene-wash"></div><div class="scene-top-shade"></div><header class="topbar"><button class="brand" data-page="home"><span class="brand-mark">♛</span><span><b>REALITY</b><small>Live · Learn · Thrive</small></span></button><div class="top-divider"></div><div class="time-block"><span class="mini-icon">◷</span><span><b id="clock">08:15 AM</b><small id="dayLabel">Monday · Day 1</small></span></div><div class="location-block"><span class="pin">⌖</span><span><b id="locationText">Choose your location</b><small id="weatherText">Local conditions · Demo</small></span></div><div class="cash-pill"><span>◉</span><b id="cashText">UGX 500,000</b><button data-action="finance" aria-label="Open finances">＋</button></div><button class="profile-button" data-action="profile"><img src="assets/character-placeholder.png" alt="Temporary player portrait"><i></i></button><button class="header-icon" data-page="more" aria-label="Settings">⚙</button><button class="header-icon notification" data-page="people" aria-label="Notifications">♧<em>2</em></button></header>
-<nav class="side-nav" aria-label="Main navigation"><button class="selected" data-page="home"><span>⌂</span><small>Home</small></button><button data-page="life"><span>♡</span><small>Life</small></button><button data-page="work"><span>▣</span><small>Work</small></button><button data-page="study"><span>◇</span><small>Study</small></button><button data-page="people"><span>♧</span><small>People</small></button><button data-page="finance"><span>▥</span><small>Finance</small></button><button data-page="world"><span>✈</span><small>World</small></button><button data-page="more"><span>•••</span><small>More</small></button></nav>
-<section class="home-scene" id="homeScene"><div class="character-wrap"><img class="character" src="assets/character-placeholder.png" alt="Temporary pilot character"><span class="character-note">Temporary pilot character</span></div><div class="welcome-bubble glass"><span class="crown-mini">♛</span><div><b id="greeting">Good morning!</b><p>Another day, new opportunities...</p></div></div><aside class="right-stack"><section class="glass panel schedule"><div class="panel-heading"><span class="panel-icon blue">▦</span><h2>Today's Overview</h2></div><div id="scheduleList"><div class="schedule-row"><span class="task-icon orange">▣</span><span><b>Morning routine</b><small>08:00 AM – 09:00 AM</small></span><i class="done">✓</i></div><div class="schedule-row"><span class="task-icon violet">◇</span><span><b>Explore opportunities</b><small>10:00 AM – 12:00 PM</small></span><i class="pending"></i></div><div class="schedule-row"><span class="task-icon pink">✣</span><span><b>Exercise</b><small>06:00 PM – 07:00 PM</small></span><i class="pending"></i></div></div><button class="text-link" data-page="life">View schedule →</button></section><section class="glass panel wellbeing"><div class="panel-heading"><span class="panel-icon heart">♥</span><h2>Your Wellbeing</h2></div><div id="homeMeters"></div><button class="text-link" data-page="life">View wellbeing →</button></section><section class="glass panel world-news"><div class="panel-heading"><span class="panel-icon blue">◎</span><h2>World & Local Life</h2><button class="text-link" data-page="world">Explore →</button></div><div class="news-preview"><div class="news-thumb"></div><div><b>Your world is waiting</b><p>Explore places, activities and opportunities around you.</p></div></div></section></aside><button class="glass welcome-card" data-page="life"><span class="welcome-check">✓</span><span><b>Welcome to Reality!</b><small>Your new life has begun. Make the most of it!</small></span><strong>›</strong></button></section>
-<section class="subpage" id="subpage" hidden><div class="subpage-heading"><div><small class="eyebrow">YOUR LIFE, YOUR STORY</small><h1 id="pageTitle">Life</h1><p id="pageSubtitle">Shape your day, one decision at a time.</p></div><button class="advance-button" data-action="advance">＋ 1 hour</button></div><div id="pageContent" class="page-grid"></div></section><div id="toast" role="status" aria-live="polite"></div></div></main><script src="assets/reality.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#eaf1ff">
+<title>Reality — Your Life, Your Story</title>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="assets/reality.css">
+<link rel="stylesheet" href="assets/reality-layout-fix.css">
+</head>
+<body>
+<div id="rotateNotice">Reality is designed for landscape. Please rotate your device.</div>
+<main id="realityApp">
+<div class="scene" id="scene">
+<div class="scene-wash"></div><div class="scene-top-shade"></div>
+<header class="topbar">
+<button class="brand" data-page="home"><span class="brand-mark">♛</span><span><b>REALITY</b><small>Live · Learn · Thrive</small></span></button>
+<div class="top-divider"></div>
+<div class="time-block"><span class="mini-icon">◷</span><span><b id="clock">08:15 AM</b><small id="dayLabel">Monday · Day 1</small></span></div>
+<div class="location-block"><span class="pin">⌖</span><span><b id="locationText">Choose your location</b><small id="weatherText">Local conditions · Demo</small></span></div>
+<div class="cash-pill"><span>◉</span><b id="cashText">UGX 500,000</b><button data-action="finance" aria-label="Open finances">＋</button></div>
+<button class="profile-button" data-action="profile"><img src="assets/character-placeholder.png" alt="Temporary player portrait"><i></i></button>
+<button class="header-icon" data-page="more" aria-label="Settings">⚙</button>
+<button class="header-icon notification" data-page="people" aria-label="Notifications">♧<em>2</em></button>
+</header>
+<nav class="side-nav" aria-label="Main navigation">
+<button class="selected" data-page="home"><span>⌂</span><small>Home</small></button>
+<button data-page="life"><span>♡</span><small>Life</small></button>
+<button data-page="work"><span>▣</span><small>Work</small></button>
+<button data-page="study"><span>◇</span><small>Study</small></button>
+<button data-page="people"><span>♧</span><small>People</small></button>
+<button data-page="finance"><span>▥</span><small>Finance</small></button>
+<button data-page="world"><span>✈</span><small>World</small></button>
+<button data-page="more"><span>•••</span><small>More</small></button>
+</nav>
+<section class="home-scene" id="homeScene">
+<div class="character-wrap"><img class="character" src="assets/character-placeholder.png" alt="Temporary pilot character"><span class="character-note">Temporary pilot character</span></div>
+<div class="welcome-bubble glass"><span class="crown-mini">♛</span><div><b id="greeting">Good morning!</b><p>Another day, new opportunities...</p></div></div>
+<aside class="right-stack">
+<section class="glass panel schedule"><div class="panel-heading"><span class="panel-icon blue">▦</span><h2>Today's Overview</h2></div>
+<div id="scheduleList"><div class="schedule-row"><span class="task-icon orange">▣</span><span><b>Morning routine</b><small>08:00 AM – 09:00 AM</small></span><i class="done">✓</i></div><div class="schedule-row"><span class="task-icon violet">◇</span><span><b>Explore opportunities</b><small>10:00 AM – 12:00 PM</small></span><i class="pending"></i></div><div class="schedule-row"><span class="task-icon pink">✣</span><span><b>Exercise</b><small>06:00 PM – 07:00 PM</small></span><i class="pending"></i></div></div>
+<button class="text-link" data-page="life">View schedule →</button></section>
+<section class="glass panel wellbeing"><div class="panel-heading"><span class="panel-icon heart">♥</span><h2>Your Wellbeing</h2></div><div id="homeMeters"></div><button class="text-link" data-page="life">View wellbeing →</button></section>
+<section class="glass panel world-news"><div class="panel-heading"><span class="panel-icon blue">◎</span><h2>World & Local Life</h2><button class="text-link" data-page="world">Explore →</button></div><div class="news-preview"><div class="news-thumb"></div><div><b>Your world is waiting</b><p>Explore places, activities and opportunities around you.</p></div></div></section>
+</aside>
+<button class="glass welcome-card" data-page="life"><span class="welcome-check">✓</span><span><b>Welcome to Reality!</b><small>Your new life has begun. Make the most of it!</small></span><strong>›</strong></button>
+</section>
+<section class="subpage" id="subpage" hidden><div class="subpage-heading"><div><small class="eyebrow">YOUR LIFE, YOUR STORY</small><h1 id="pageTitle">Life</h1><p id="pageSubtitle">Shape your day, one decision at a time.</p></div><button class="advance-button" data-action="advance">＋ 1 hour</button></div><div id="pageContent" class="page-grid"></div></section>
+<div id="toast" role="status" aria-live="polite"></div>
+</div></main>
+<script src="assets/reality.js"></script>
+</body></html>
