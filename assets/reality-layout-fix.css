@@ -93,3 +93,71 @@ html,body,#realityApp,.scene{width:100%;height:100%;min-height:320px;overflow:hi
 @media(max-width:1050px){.subpage{background:rgba(235,243,253,.06)}.page-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.page-card.wide{grid-column:span 1}.side-nav{bottom:8px}}
 @media(max-height:560px) and (orientation:landscape){.side-nav{top:calc(var(--top) + 8px);bottom:5px;gap:1px}.side-nav button span{font-size:18px}.side-nav button small{font-size:8px}.subpage-heading{background:rgba(255,255,255,.66)}.page-card{background:rgba(255,255,255,.68);padding:9px}}
 @media(max-width:700px) and (orientation:landscape){.side-nav{width:49px;left:4px}.side-nav button{gap:1px}.side-nav button span{font-size:19px}.side-nav button small{font-size:8px}.page-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Reality visual correction — append after existing rules.
+   Removes the subpage veil and prevents wide cards from spanning the whole scene. */
+#subpage.subpage{
+  background:transparent!important;
+  -webkit-backdrop-filter:none!important;
+  backdrop-filter:none!important;
+  isolation:auto;
+}
+#subpage.subpage:before,
+#subpage.subpage:after{
+  display:none!important;
+  content:none!important;
+}
+#subpage .subpage-heading{
+  background:rgba(255,255,255,.62)!important;
+  border:1px solid rgba(255,255,255,.82)!important;
+  -webkit-backdrop-filter:blur(16px) saturate(1.12)!important;
+  backdrop-filter:blur(16px) saturate(1.12)!important;
+}
+#subpage .page-grid{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  align-items:start!important;
+  gap:clamp(10px,1.3vw,18px)!important;
+}
+#subpage .page-card,
+#subpage .page-card.wide{
+  grid-column:auto!important;
+  min-width:0!important;
+  background:rgba(255,255,255,.68)!important;
+  border:1px solid rgba(255,255,255,.88)!important;
+  -webkit-backdrop-filter:blur(17px) saturate(1.1)!important;
+  backdrop-filter:blur(17px) saturate(1.1)!important;
+  box-shadow:0 8px 22px rgba(27,45,75,.13)!important;
+}
+#subpage .page-card h2{margin-bottom:10px}
+#subpage .page-card p{color:#526783}
+#subpage .stat-line{border-bottom-color:rgba(91,117,153,.2)}
+#subpage .action-button{
+  background:rgba(255,255,255,.82);
+  border-color:rgba(94,128,177,.3);
+}
+.side-nav{
+  background:rgba(255,255,255,.64)!important;
+  border-color:rgba(255,255,255,.9)!important;
+}
+.side-nav button{
+  color:#355273!important;
+  text-shadow:none!important;
+}
+.side-nav button.selected,
+.side-nav button:hover{
+  background:rgba(255,255,255,.96)!important;
+  color:#145fae!important;
+}
+@media(max-width:700px) and (orientation:landscape){
+  #subpage.subpage{padding-left:60px!important;padding-right:9px!important}
+  #subpage .page-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  #subpage .page-card{padding:11px!important}
+  .side-nav{width:49px!important;left:4px!important}
+  .side-nav button small{font-size:9px!important}
+}
+@media(max-height:560px) and (orientation:landscape){
+  #subpage.subpage{padding-top:10px!important;padding-bottom:16px!important}
+  #subpage .subpage-heading{margin-bottom:10px!important;padding:9px 13px!important}
+  #subpage .page-card{padding:10px!important}
+}
+
