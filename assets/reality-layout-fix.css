@@ -1,0 +1,75 @@
+/* Reality shared-scene and landscape layout refinement.
+   Loaded after reality.css so the original theme and gameplay styles remain intact. */
+:root{--top:clamp(54px,7.2vh,78px);--rail:clamp(52px,4vw,76px)}
+html,body,#realityApp,.scene{width:100%;height:100%;min-height:320px;overflow:hidden}
+.scene{background-size:cover;background-position:center center}
+.topbar{height:var(--top);gap:clamp(7px,1.4vw,20px);padding-inline:clamp(9px,1.8vw,24px)}
+.brand{min-width:clamp(105px,16vw,220px)}
+.brand-mark{font-size:clamp(25px,3vw,40px)}
+.brand b{font-size:clamp(16px,1.8vw,24px)}
+.time-block b,.location-block b{font-size:clamp(10px,1.05vw,14px)}
+.side-nav{top:calc(var(--top) + 14px);width:var(--rail);left:clamp(5px,1vw,14px);bottom:12px}
+.side-nav button{min-height:34px;flex:1;max-height:64px}
+.home-scene{inset:var(--top) 0 0}
+.character-wrap{max-height:94%;left:7%;width:43%}
+.right-stack{max-height:calc(100% - 8%);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;gap:clamp(6px,1vh,14px)}
+.glass,.page-card,.subpage-heading{backdrop-filter:blur(20px) saturate(1.12)}
+/* Sub-pages no longer replace the world with an opaque webpage. */
+.subpage{inset:var(--top) 0 0 0;padding:clamp(12px,2.3vw,30px) clamp(12px,2.5vw,34px) 28px calc(var(--rail) + clamp(22px,3.2vw,42px));background:linear-gradient(110deg,rgba(231,240,252,.22),rgba(241,247,255,.34));backdrop-filter:blur(2px);overflow:auto;scrollbar-width:thin;scrollbar-color:rgba(69,100,145,.35) transparent}
+.subpage-heading{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:0 0 clamp(10px,1.5vh,18px);padding:clamp(11px,1.6vw,20px) clamp(14px,2vw,24px);border-radius:20px;background:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.92);box-shadow:0 8px 24px rgba(34,48,75,.13)}
+.subpage h1{font-size:clamp(21px,2.4vw,32px);margin:4px 0;color:#172b4b}
+.subpage-heading p{font-size:clamp(10px,1vw,13px);margin:0;color:#61718b}
+.page-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(9px,1.25vw,16px);align-items:start}
+.page-card{min-width:0;padding:clamp(12px,1.55vw,20px);border-radius:19px;background:rgba(255,255,255,.76);border:1px solid rgba(255,255,255,.94);box-shadow:0 8px 25px rgba(34,48,75,.13)}
+.page-card.wide{grid-column:span 2}
+.page-card h2{font-size:clamp(13px,1.25vw,17px);margin:0 0 10px;color:#1c355b}
+.page-card p,.feed-entry{font-size:clamp(10px,.98vw,13px);line-height:1.5}
+.stat-line{font-size:clamp(10px,.98vw,13px);padding:8px 0}
+.action-button{font-size:clamp(9px,.9vw,12px);padding:9px 11px;border-radius:12px}
+.advance-button{font-size:clamp(10px,1vw,12px);padding:10px 15px}
+#toast{z-index:40;max-width:calc(100vw - 28px);text-align:center}
+@media (max-width:1050px){
+  .page-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .subpage{padding-left:calc(var(--rail) + 20px)}
+  .page-card{padding:12px}
+  .right-stack{width:33%;right:1%}
+  .panel{padding:10px 12px}
+  .schedule-row{padding:6px 0}
+}
+@media (max-height:560px) and (orientation:landscape){
+  :root{--top:50px;--rail:50px}
+  .topbar{gap:6px}
+  .brand{min-width:96px}
+  .brand small,.top-divider{display:none}
+  .side-nav{top:58px;bottom:5px;padding:4px}
+  .side-nav button{min-height:25px}
+  .side-nav button span{font-size:18px}
+  .side-nav button small{font-size:8px}
+  .right-stack{top:2%;max-height:96%;gap:5px}
+  .panel{padding:7px 9px}
+  .panel-heading{padding-bottom:5px}
+  .schedule-row{padding:4px 0}
+  .welcome-card{min-height:42px;padding:7px 10px}
+  .welcome-card small{font-size:8px}
+  .subpage{padding-top:9px;padding-bottom:16px}
+  .subpage-heading{padding:8px 12px;margin-bottom:9px}
+  .subpage h1{font-size:20px}
+  .page-card{padding:9px}
+  .stat-line,.feed-entry{padding:5px 0}
+  .action-button{padding:6px 8px}
+}
+@media (max-width:700px) and (orientation:landscape){
+  .brand{min-width:86px}
+  .location-block{max-width:24vw}
+  .cash-pill{padding:5px 6px}
+  .cash-pill>span{display:none}
+  .header-icon{width:25px}
+  .side-nav{width:46px;left:4px}
+  .subpage{padding-left:60px;padding-right:8px}
+  .page-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .page-card.wide{grid-column:span 2}
+  .character-wrap{left:4%;width:45%}
+  .right-stack{width:35%}
+  .welcome-bubble{left:39%;max-width:31%}
+  .welcome-card{width:39%}
+}
